@@ -1,0 +1,11 @@
+{
+  "Perplexity": {
+    "selectors": {
+      "composer": {
+        "versioned": [
+          { "selector": "textarea[aria-label='New prompt']" }
+        ]
+      }
+    }
+  }
+}
